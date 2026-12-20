@@ -4204,15 +4204,7 @@
   {
     "context": "DragonFly BSD",
     "authoritative_id": "chipset-independent",
-    "package": "DragonFly:*"
-  },
-  {
-    "context": "DragonFly BSD",
-    "authoritative_id": "i686",
-    "bitness": 32,
-    "endianness": "LE",
-    "port_tree": "i386",
-    "package": "DragonFly:*:i386"
+    "package": "dragonfly:*"
   },
   {
     "context": "DragonFly BSD",
@@ -4220,7 +4212,7 @@
     "bitness": 64,
     "endianness": "LE",
     "port_tree": "x86_64",
-    "package": "DragonFly:*:x86_64"
+    "package": "dragonfly:*:x86:64"
   },
   {
     "context": "Dragora",
