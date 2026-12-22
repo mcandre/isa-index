@@ -1,6 +1,6 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "https://raw.githubusercontent.com/mcandre/platforms/refs/heads/main/isa.json",
+    "$id": "https://raw.githubusercontent.com/mcandre/isa-index/refs/heads/main/isa.json",
     "title": "ISA",
     "description": "Architecture Label",
     "type": "object",
