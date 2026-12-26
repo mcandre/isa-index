@@ -5370,8 +5370,91 @@
   },
   {
     "context": "Flatpak",
-    "authoritative_id": "chipset-independent",
-    "package": "noarch"
+    "authoritative_id": "aarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "aarch64",
+    "package": "aarch64"
+  },
+  {
+    "context": "Flatpak",
+    "authoritative_id": "armv7",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "arm",
+    "package": "arm"
+  },
+  {
+    "context": "Flatpak",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "i386",
+    "package": "i386"
+  },
+  {
+    "context": "Flatpak",
+    "authoritative_id": "loongarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "loongarch64",
+    "package": "loongarch64"
+  },
+  {
+    "context": "Flatpak",
+    "authoritative_id": "mips64el",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "mips64el",
+    "package": "mips64el"
+  },
+  {
+    "context": "Flatpak",
+    "authoritative_id": "mipsel",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "mipsel",
+    "package": "mipsel"
+  },
+  {
+    "context": "Flatpak",
+    "authoritative_id": "ppc64",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "ppc64",
+    "package": "ppc64"
+  },
+  {
+    "context": "Flatpak",
+    "authoritative_id": "ppc64le",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "ppc64le",
+    "package": "ppc64le"
+  },
+  {
+    "context": "Flatpak",
+    "authoritative_id": "riscv64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "riscv64",
+    "package": "riscv64"
+  },
+  {
+    "context": "Flatpak",
+    "authoritative_id": "s390x",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "s390x",
+    "package": "s390x"
+  },
+  {
+    "context": "Flatpak",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "x86_64",
+    "package": "x86_64"
   },
   {
     "context": "Forth",
