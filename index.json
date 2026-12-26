@@ -16033,6 +16033,134 @@
     "package": "any"
   },
   {
+    "context": "UAParser.js",
+    "authoritative_id": "AVR",
+    "bitness": 8,
+    "endianness": "LE",
+    "port_tree": "avr",
+    "package": "avr"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "IA-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "ia64",
+    "package": "ia64"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "aarch64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "arm64",
+    "package": "arm64"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "arm",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "arm",
+    "package": "arm"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "armv7",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "armhf",
+    "package": "armhf"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "hppa",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "pa-risc",
+    "package": "pa-risc"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "i686",
+    "bitness": 32,
+    "endianness": "LE",
+    "port_tree": "ia32",
+    "package": "ia32"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "m68k",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "68k",
+    "package": "68k"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "mips",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "irix",
+    "package": "irix"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "mips",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "mips",
+    "package": "mips"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "mips64",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "irix64",
+    "package": "irix64"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "mips64",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "mips64",
+    "package": "mips64"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "ppc",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "ppc",
+    "package": "ppc"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "sparc",
+    "bitness": 32,
+    "endianness": "BE",
+    "port_tree": "sparc",
+    "package": "sparc"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "sparc64",
+    "bitness": 64,
+    "endianness": "BE",
+    "port_tree": "sparc64",
+    "package": "sparc64"
+  },
+  {
+    "context": "UAParser.js",
+    "authoritative_id": "x86-64",
+    "bitness": 64,
+    "endianness": "LE",
+    "port_tree": "amd64",
+    "package": "amd64"
+  },
+  {
     "context": "UNIX",
     "authoritative_id": "68000",
     "bitness": 16,
